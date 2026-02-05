@@ -8,6 +8,7 @@
   font-style: normal;
 }
 
+
 .rough-container {
   background-color: #000;
   padding: 60px;
@@ -43,27 +44,61 @@
   color: black;
   -webkit-text-stroke: 12px white;
   paint-order: stroke fill; 
+}
+
+.xl-header-effect {
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  color: black;
+  -webkit-text-stroke: 22px white;
+  paint-order: stroke fill; 
   /* text-shadow: 
     2px 2px 0px rgba(0, 0, 0, 0.3),
     4px 4px 0px rgba(0, 0, 0, 0.2),
     6px 6px 0px rgba(0, 0, 0, 0.1); */
+}
+
+
+
+.spacing-sm{
+  letter-spacing: 0.3rem;
+}
+
+.spacing-md{
+  letter-spacing: 0.7rem;
+}
+
+.spacing-lg{
+  letter-spacing: 1.25rem;
+}
+
+.header-shadow-sm-3d{
   filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.4));
+}
+
+.header-shadow-md-3d{
+  filter: drop-shadow(0px 8px 4px rgba(0, 0, 0, 0.6));
+}
+
+.header-shadow-lg-3d{
+  filter: drop-shadow(0px 10px 10px rgba(0, 0, 0, 0.4));
+}
+
+.inner-block-effect{
+  @apply border-white/75 border-y-[1.7rem] shadow-[inset_0_15px_15px_-5px_rgba(23,23,23,0.4),_inset_1px_-15px_15px_-5px_rgba(23,23,23,0.4)] z-[-1] bg-[#252525]
+}
+
+.inner-block-effect-nb{
+  @apply border-white/75 border-t-[1.7rem] shadow-[inset_0_15px_15px_-5px_rgba(23,23,23,0.4)] z-[-1] bg-[#252525]
+}
+
+.inner-block-effect-nt{
+  @apply border-white/75 border-b-[1.7rem] shadow-[inset_1px_-15px_15px_-5px_rgba(23,23,23,0.4)] z-[-1] bg-[#252525]
 }
 
 .grunge-effect {
   filter: url(#rough-edge-filter);
   background-image: url(#rough-edge-filter);
   image-rendering: pixelated; 
-}
-
-.l-spacing-sm{
-  letter-spacing: 0.3rem;
-}
-
-.l-spacing-md{
-  letter-spacing: 0.7rem;
-}
-
-.l-spacing-lg{
-  letter-spacing: 1.25rem;
 }

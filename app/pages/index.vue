@@ -1,13 +1,19 @@
 <script setup lang="ts">
-const { data: home } = await useAsyncData(() => queryCollection('content').path('/').first())
+import Divider from '~/components/ui/divider/Divider.vue';
+import GrungeEffect from '~/components/ui/grunge/GrungeEffect.vue';
 
 useSeoMeta({
-  title: home.value?.title,
-  description: home.value?.description
+  title: 'A3IK | Portfolio',
 })
 </script>
 
 <template>
-  <ContentRenderer v-if="home" :value="home" />
-  <div v-else>Home not found</div>
+  <div class="flex flex-col items-center">
+    <MainHeader />
+    <StatsContainer />
+    <Divider />
+    <LatestPostsContainer />
+    <Divider />
+    <ActiveProjectsContainer />
+  </div>
 </template>
