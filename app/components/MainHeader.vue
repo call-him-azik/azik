@@ -27,21 +27,24 @@ const cards = [
 </script>
 
 <template>
-  <div class="relative w-full h-[50rem] overflow-hidden">
+  <div class="relative w-full h-[60rem] overflow-auto">
     <NuxtImg
       src="/header_bg.png"
       class="absolute inset-0 w-full h-full object-cover z-[-99]"
     />
     <div class="absolute inset-0 inner-block-effect grunge-effect pointer-events-none inner-block-effect"></div>
 
-    <div class="w-full h-full flex 2xl:flex-row xl:flex-row flex-col-reverse justify-evenly items-center 2xl:px-50 xl:px-50 py-50 gap-[5rem]">
+    <div class="w-full h-full flex 2xl:flex-row xl:flex-row flex-col-reverse justify-evenly items-center 2xl:px-50 xl:px-50 py-30 gap-[5rem]">
       
       <div class="flex flex-col gap-10">
-        <h1 class="l-header-effect text-[90px] spacing-md header-shadow-md-3d grunge-effect text-center">Your way, my path!</h1>
+        <div class="flex flex-col">
+          <h1 class="l-header-effect text-[90px] spacing-md header-shadow-md-3d grunge-effect text-center">Your way!</h1>
+        <h1 class="l-header-effect text-[90px] spacing-md header-shadow-md-3d grunge-effect text-center">My Path!</h1>
+        </div>
         <h4 class="text-effect text-[25px] spacing-sm header-shadow-md-3d grunge-effect text-center">That's why you here!</h4>
       </div>
 
-      <div class="flex items-center justify-center -space-x-32 relative">
+      <div class="flex items-center justify-center -space-x-32 relative h-full w-[60rem]">
         <div
           v-for="card in cards"
           :key="card.id"
@@ -49,10 +52,10 @@ const cards = [
           :class="[card.initialZ]"
           :style="{ transform: `rotate(${card.rotation})` }"
         >
-          <div class="w-[320px] h-[450px] transition-transform duration-500 group-hover:scale-110 overflow-hidden rounded-2xl">
+          <div class="w-[320px] h-[450px] transition-transform duration-500 group-hover:scale-110 overflow-hidden grunge-effect">
             <NuxtImg
               :src="card.url"
-              class="w-full h-full object-contain"
+              class="w-full h-full object-contain rounded-2xl"
               :alt="card.title"
             />
           </div>
